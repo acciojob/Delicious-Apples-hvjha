@@ -156,3 +156,22 @@ body {
     line-height: 1.6;
     color: #555555;
 }
+.description ul {
+    padding-left: 18px;
+    font-size: 9px;
+    line-height: 1.6;
+    color: #555555;
+}
+
+.buy--btn {
+    background-color: #ff3f40;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 13px 25px;
+    margin-top: 20px;
+    font-size: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 5px 12px rgba(255, 63, 64, 0.3);
+}
